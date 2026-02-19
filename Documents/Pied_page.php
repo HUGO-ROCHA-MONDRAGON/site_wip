@@ -1,35 +1,58 @@
-<div id="pied_page">
-	
-	<!--
-	
-	<div class="social_div">
-		<img src="Images/facebook0.png" alt="Facebook - Master 272" class="social" />
-	</div>
-	<div class="social_div">
-		<img src="Images/twitter0.png" alt="Twitter - Master 272" class="social" />
-	</div>
-	<div class="social_div">
-		<font size="4"> Suivez toutes les actualités du Master 272 IEF sur les réseaux sociaux ! </font>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <!-- Placeholder for Dauphine logo — replace src when available -->
+      <img src="Images/dauphine_master.png" alt="Master 272 EIF — Dauphine-PSL" />
+      <p>Universite Paris-Dauphine<br>
+         Place du Mal de Lattre de Tassigny<br>
+         75775 Paris CEDEX 16</p>
+    </div>
 
-	</div>
-	
-	-->
-	
-	<div class="social_div" >
-		<img src="Images/barre_foot.png"  class="social_foot" />
-	</div>
-	
-	
-	
-	<P size="0.2em"> &copy;  2019 <B> Master 272 </B>
-	&#124;&nbsp;<a href="Accueil.php" class="liens">Accueil</a>
-	&nbsp;&#124;&nbsp;<a href="Presentation.php" class="liens">Présentation</a>
-	&nbsp;&#124;&nbsp;<a href="Enseignement.php" class="liens">Enseignement</a>
-	&nbsp;&#124;&nbsp;<a href="Admission.php" class="liens">Admission</a>
-	&nbsp;&#124;&nbsp;<a href="Apprentissage.php" class="liens">Apprentissage</a>
-	&nbsp;&#124;&nbsp;<a href="Debouches.php" class="liens"> Débouchés </a>
-	&nbsp;&#124;&nbsp;<a href="Association.php" class="liens">Association</a>
-	&nbsp;&#124;&nbsp;<a href="Contact.php" class="liens">Contact</a>
-	</P>
-</div>
+    <div class="footer-col">
+      <h4>Directeur</h4>
+      <ul>
+        <li>Prof. Philippe Bernard</li>
+      </ul>
+      <h4 style="margin-top:1.5rem;">Secretariat</h4>
+      <ul>
+        <li>Laure Levent</li>
+        <li><a href="mailto:laure.levent@dauphine.psl.eu">laure.levent@dauphine.psl.eu</a></li>
+        <li>Bureau D405</li>
+        <li>+33 (0)1 44 05 47 88</li>
+      </ul>
+      <ul style="margin-top:1rem;">
+        <li><a href="Contact.php">Formulaire de contact</a></li>
+      </ul>
+    </div>
 
+    <div class="footer-col">
+      <h4>Paris Dauphine</h4>
+      <ul>
+        <li><a href="https://dauphine.psl.eu" target="_blank" rel="noopener">Dauphine-PSL</a></li>
+        <li><a href="Presentation.php">Presentation</a></li>
+        <li><a href="Enseignement.php">Enseignement</a></li>
+        <li><a href="Admission.php">Admission</a></li>
+        <li><a href="Apprentissage.php">Apprentissage</a></li>
+        <li><a href="Debouches.php">Debouches</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Plan du site</h4>
+      <ul>
+        <li><a href="Accueil.php">Accueil</a></li>
+        <li><a href="Enseignement_M1.php">Programme M1</a></li>
+        <li><a href="Enseignement_M2.php">Programme M2</a></li>
+        <li><a href="Association.php">Association RELIEF</a></li>
+        <li><a href="Contact.php">Contact</a></li>
+      </ul>
+      <ul style="margin-top:1rem;">
+        <li><a href="https://dauphine.psl.eu/mentions-legales" target="_blank" rel="noopener">Mentions legales</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>&copy; 2026 Master 272 EIF &mdash; Universite Paris Dauphine-PSL</span>
+  </div>
+</footer>

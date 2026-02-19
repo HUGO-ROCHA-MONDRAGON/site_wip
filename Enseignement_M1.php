@@ -1,221 +1,165 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-	
-	
-	<!---------------------------- Paramètres ----------------------------->
-	<?php include("Documents/Param.php"); ?>
+  <?php include("Documents/Param.php"); ?>
 </head>
 <body>
-	<div id="bloc_page">
-	<!---------------------------- En-tête de la page ----------------------------->
-		<header>
-		<!---------------------------- Bannière ----------------------------->
-			
-			<?php include("Documents/Banniere.php"); ?>
-			 
-		 <!---------------------------- MENU ----------------------------->
-		 	 
-			<?php include("Documents/Menu.php"); ?>
-			
-		</header>
-		
-		
-		<!---------------------------- Zone de l'image d'accueil  ----------------------------->
-	
-		<?php include("Documents/News.php"); ?>
-		
-	</div>	
-	
-	
-	<!---------------------------- Contenu de la page  ----------------------------->
-	
-	
-	
-	<div id="bloc_page2">
-	
-		<section id="art_princ">
-		
-			<aside id="asid_nav">
-			
-			
-			
-				<div class="titre_coté">
-					Enseignement
-				</div>
-				<img src="Images/bar.png" />
-		
-				<UL>
-                    <LI> <a href="Enseignement.php#Credo_pedagogique" class="liens_nav"> Crédo pédagogique </a></LI>
-                        <LI> <a href="Enseignement_M1.php#M1" class="liens_nav"> Première année (M1) </a></LI>
-						<UL>
-                            <LI> <a href="Enseignement_M1.php#Formation_Apprentissage" class="liens_nav"> Formation Apprentissage</a></LI>
-                                <LI> <a href="Enseignement_M1.php#Formation_Initiale" class="liens_nav"> Formation Initiale</a></LI>
-						</UL>
-                        <LI> <a href="Enseignement_M2.php#M2" class="liens_nav"> Deuxième année (M2)  </a></LI>
-				</UL>
-			
-			</aside>
-		
-			<article id="art">
-				
-				<h1 id="M1"> Première année (M1) </h1>
-				
-                <P> Les étudiants suivent des enseignements obligatoires puis choisissent la majeure finance de marché ou la majeure finance d’entreprise. Cette orientation n’est pas définitive. L’étudiant pourra ajuster son orientation en deuxième année en suivant des cours de niveau intermédiaire en finance de marché et en finance d’entreprise.</P>
 
-                <P> L’UE application professionnelle valorise l’apprentissage. La note de cette UE est la moyenne de notes : évaluation du travail en entreprise par le maître d’apprentissage, évaluation du mémoire d’apprentissage par le tuteur université et évaluation de la soutenance par le jury.</P>
-					
-                <P style="margin-top:2em"><h1 id="Formation_Apprentissage"> Formation Apprentissage</h1></P>				
-                    <P style="margin-top:1em"><h1> <B> Semestre 1 </B> </h1></P>
-				
-				<table>
-					<thead>
-                        <tr><td class="Cours">Cours</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td></tr>
-					</thead>
-					<tbody>
-                        <tr><td class="Cours">Applications professionnelles</td><td class="Enseignant"></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Anglais</td><td class="Enseignant"></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Econométrie</td><td class="Enseignant"> <a href="https://sites.google.com/site/yannicklepen/yannick" class="liens" target="_blank"> Yannick Le Pen</a></td><td class="ECTS">6</td></tr>
-                        <tr><td class="Cours">Macroéconomie </td><td class="Enseignant"><a href="http://chairgovreg.fondation-dauphine.fr/fr/anne-epaulard" class="liens" target="_blank"> Anne Epaulard</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Gestion de portefeuille</td><td class="Enseignant"><a href="https://www.dauphine.fr/en/research/enseignants/detail-cv/profile/philippe-bernard.html" class="liens" target="_blank"> Philippe Bernard</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Produits dérivés</td><td class="Enseignant"><a href="http://www.jeromemathis.fr/" class="liens" target="_blank"> Jérôme Mathis</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Calcul stochastique</td><td class="Enseignant"><a href="http://www.jeromemathis.fr/" class="liens" target="_blank"> Jérôme Mathis</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Diagnostic financier des entreprises</td><td class="Enseignant"><a href="https://www.linkedin.com/in/herv%C3%A9-de-mones-d-elbouix-123b4018/" class="liens" target="_blank"> Hervé de Mones</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Informatique appliquée la finance</td><td class="Enseignant">4 intervenants</td><td class="ECTS">3</td></tr>
-					</tbody>
-				</table>
-				
-                    <P style="margin-top:1em"><h1> <B> Semestre 2 </B> </h1></P>
+<?php include("Documents/Banniere.php"); ?>
+<?php include("Documents/Menu.php"); ?>
 
-                    <P style="margin-top:2em"> <B>Majeure Finance de Marché</B></P>
-			
-				<table>
-					<thead>
-                        <tr><td class="Cours">Cours</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td></tr>
-					</thead>
-					<tbody>
-                        <tr><td class="Cours">Applications professionnelles</td><td class="Enseignant"></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Microéconomie</td><td class="Enseignant">  <a href="https://sites.google.com/site/franckbiendauphine/" class="liens" target="_blank"> Franck Bien</a> </td><td class="ECTS">6</td></tr>
-                        <tr><td class="Cours">Applications financières en python</td><td class="Enseignant"><a href="https://www.dauphine.fr/en/research/enseignants/detail-cv/profile/sylvain-benoit.html" class="liens" target="_blank"> Sylvain Benoit</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Gestion des risques </td><td class="Enseignant"></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Introduction à Matlab</td><td class="Enseignant"><a href="https://www.dauphine.fr/fr/recherche/enseignants/detail-cv/profile/kevin-beaubrun-diant.html" class="liens" target="_blank"> Kevin Beaubrun, </a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">UE mémoire</td><td class="Enseignant"></td><td class="ECTS">3</td></tr>
-					</tbody>
-					<thead>
-                        <tr><td class="Cours">Cours Optionnel</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td></tr>
-					</thead>
-					<tbody>
-                        <tr><td class="Cours">Analyse factorielle de la performance avec Matlab</td><td class="Enseignant"><a href="https://sites.google.com/site/yannicklepen/yannick" class="liens" target="_blank"> Yannick Le Pen</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Modelisation des risques financiers avec Maltab</td><td class="Enseignant"></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Applications financières en R</td><td class="Enseignant"><a href="https://www.linkedin.com/in/mabrouk-chetouane/?originalSubdomain=fr" class="liens" target="_blank"> Mabrouk Chetouane </a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Introduction à C#  </td><td class="Enseignant"> Mohamed Kadda </td><td class="ECTS">3</td></tr>
-					</tbody>
-				</table>
+<section class="hero-sm">
+  <h1>Enseignement — M1</h1>
+  <p>Programme de première année</p>
+</section>
 
-                    <P style="margin-top:2em"> <B> Majeure Finance d'entreprise  </B></P>
+<div class="page-body">
+  <article class="page-article">
 
-				<table>
-					<thead>
-                        <tr><td class="Cours">Cours</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td></tr>
-					</thead>
-					<tbody>
-                        <tr><td class="Cours">Applications professionnelles</td><td class="Enseignant"></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Microéconomie</td><td class="Enseignant">  <a href="https://sites.google.com/site/franckbiendauphine/" class="liens" target="_blank"> Franck Bien</a> </td><td class="ECTS">6</td></tr>
-                        <tr><td class="Cours">Evaluation d'entreprise</td><td class="Enseignant">Stéphanie Abboud, <a href="https://www.linkedin.com/in/herv%C3%A9-de-mones-d-elbouix-123b4018/" class="liens" target="_blank"> Hervé de Mones</a> </td><td class="ECTS">6</td></tr>
-                        <tr><td class="Cours">Modelisation financière </td><td class="Enseignant">Hugo Gervais </td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Contrôle de gestion stratégique</td><td class="Enseignant"><a href="https://drm.dauphine.fr/fr/drm/membres/detail-cv/profile/didier-bensadon.html" class="liens" target="_blank"> Didier Bensadon </a> </td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Théorie de la finance d'entreprise</td><td class="Enseignant"><a href="https://sites.google.com/site/fredericlossdauphine/" class="liens" target="_blank"> Frederic Loss</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Droit des sociétés</td><td class="Enseignant"><a href=https://www.linkedin.com/in/bien-fabrice-bb17a169/?originalSubdomain=fr class="liens" target="_blank"> Fabrice Bien</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">UE mémoire</td><td class="Enseignant"></td><td class="ECTS">3</td></tr>
-					</tbody>
-				</table>
+    <h1 id="M1">Première année (M1)</h1>
+    <p>Les étudiants suivent des enseignements obligatoires puis choisissent la majeure finance de marché ou la majeure finance d'entreprise. Cette orientation n'est pas définitive. L'étudiant pourra ajuster son orientation en deuxième année en suivant des cours de niveau intermédiaire.</p>
+    <p>L'UE application professionnelle valorise l'apprentissage. La note de cette UE est la moyenne des notes : évaluation du travail en entreprise par le maître d'apprentissage, évaluation du mémoire d'apprentissage par le tuteur université et évaluation de la soutenance par le jury.</p>
 
-                    <P style="margin-top:2em"><h1 id="Formation_Initiale"> Formation Initiale</h1></P>			
-                    <P style="margin-top:1em"><h1> <B> Semestre 1 </B>  </h1></P>
-				<table>
-					<thead>
-						<tr><td class="Cours">Cours</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td><tr>
-					</thead>
-					<tbody>
-                        <tr><td class="Cours">Anglais</td><td class="Enseignant">  <a href="http://dauphine.academia.edu/DeirdreGilfedder" class="liens" target="_blank"> Deirdre Gilfedder</a> </td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Econométrie</td><td class="Enseignant"> <a href="https://sites.google.com/site/yannicklepen/yannick" class="liens" target="_blank"> Yannick Le Pen, </a><a href="https://sites.google.com/site/mariebessec/home" class="liens" target="_blank"> Marie Bessec</a></td><td class="ECTS">6</td></tr>
-                        <tr><td class="Cours">Macroéconomie </td><td class="Enseignant"><a href="http://chairgovreg.fondation-dauphine.fr/fr/anne-epaulard" class="liens" target="_blank"> Anne Epaulard</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Economie de l'énergie et de l'environnement I</td><td class="Enseignant"> <a href="https://masterefc.dauphine.fr/fr/enseignement/equipe-pedagogique/sophie-meritet.html" class="liens" target="_blank"> Sophie Meritet, </a><a href="https://www.cgemp.dauphine.fr/fr/lequipe/enseignants-chercheurs/stephanie-monjon.html" class="liens" target="_blank"> Stéphanie Monjon </a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Gestion de portefeuille</td><td class="Enseignant"><a href="https://www.dauphine.fr/en/research/enseignants/detail-cv/profile/philippe-bernard.html" class="liens" target="_blank"> Philippe Bernard</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Produits dérivés</td><td class="Enseignant"><a href="http://www.jeromemathis.fr/" class="liens" target="_blank"> Jérôme Mathis</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Calcul stochastique</td><td class="Enseignant"><a href="http://www.jeromemathis.fr/" class="liens" target="_blank"> Jérôme Mathis</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Diagnostic financier des entreprises</td><td class="Enseignant"><a href="https://www.linkedin.com/in/herv%C3%A9-de-mones-d-elbouix-123b4018/" class="liens" target="_blank"> Hervé de Mones</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Informatique appliquée la finance</td><td class="Enseignant">4 intervenants</td><td class="ECTS">3</td></tr>
-					</tbody>
-				</table>
+    <h1 id="Formation_Apprentissage">Formation Apprentissage</h1>
 
-                    <P style="margin-top:2em"> <B> Majeure Finance de Marché  </B></P>
-				<table>
-					<thead>
-                        <tr><td class="Cours">Cours</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td></tr>
-					</thead>
-					<tbody>
-                        <tr><td class="Cours">Economie de l'énergie et de l'environnement II</td><td class="Enseignant"> <a href="https://cgemp.dauphine.fr/fr/lequipe/enseignants-chercheurs/anna-cretti.html" class="liens" target="_blank"> Ana Creti</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Microéconomie</td><td class="Enseignant">  <a href="https://sites.google.com/site/bertrandvilleneuvedauphine/" class="liens" target="_blank"> Bertrand Villeneuve</a> </td><td class="ECTS">6</td></tr>
-                        <tr><td class="Cours">Applications financières en python</td><td class="Enseignant"><a href="https://www.dauphine.fr/en/research/enseignants/detail-cv/profile/sylvain-benoit.html" class="liens" target="_blank"> Sylvain Benoit, </a> <a href="http://andras.niedermayer.ch/" class="liens" target="_blank"> Andras Niedermayer </a>  </td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Gestion des risques </td><td class="Enseignant"><a href="https://www.dauphine.fr/en/research/enseignants/detail-cv/profile/sylvain-benoit.html" class="liens" target="_blank"> Sylvain Benoit, </a> <a href="http://vermandel.fr/enseignements/" class="liens" target="_blank"> Gauthier Vermandel </a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Introduction à Matlab</td><td class="Enseignant"><a href="https://www.dauphine.fr/fr/recherche/enseignants/detail-cv/profile/kevin-beaubrun-diant.html" class="liens" target="_blank"> Kevin Beaubrun, </a> <a href="https://leda.dauphine.fr/membre/detail-cv.html?tx_sngprofiles_displayprofiles%5Bprofile%5D=1078&tx_sngprofiles_displayprofiles%5Baction%5D=show&tx_sngprofiles_displayprofiles%5Bcontroller%5D=Profile&cHash=db1648e810b76ca3744fc94d57182052" class="liens" target="_blank"> Audrey Desbonnet</a></td><td class="ECTS">3</td></tr>
-						<tr><td class="Cours">UE mémoire</td><td class="Enseignant"></td><td class="ECTS">3</td><tr>
-					</tbody>
-					<thead>
-                        <tr><td class="Cours">Cours Optionnel</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td></tr>
-					</thead>
-					<tbody>
-                        <tr><td class="Cours">Analyse factorielle de la performance avec Matlab</td><td class="Enseignant"><a href="https://sites.google.com/site/yannicklepen/yannick" class="liens" target="_blank"> Yannick Le Pen</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Modelisation des risques financiers avec Maltab</td><td class="Enseignant"> <a href="https://www.dauphine.fr/en/research/enseignants/detail-cv/profile/sylvain-benoit.html" class="liens" target="_blank"> Sylvain Benoit, </a> <a href="http://vermandel.fr/enseignements/" class="liens" target="_blank"> Gauthier Vermandel </a> </td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Applications financières en R</td><td class="Enseignant"><a href="https://www.linkedin.com/in/mabrouk-chetouane/?originalSubdomain=fr" class="liens" target="_blank"> Mabrouk Chetouane </a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Introduction à C#  </td><td class="Enseignant"> Mohamed Kadda </td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Financial crisis</td><td class="Enseignant"><a href="https://www.linkedin.com/in/vasumathi-vijayraghavan-b21a49112/?originalSubdomain=fr" class="liens" target="_blank"> Vasu Vijayraghavan </a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Monetary policy implementation  </td><td class="Enseignant"><a href="https://www.dauphine.fr/fr/recherche/enseignants/detail-cv/profile/mariana-rojas-breu.html" class="liens" target="_blank">Mariana Rojas Breu </a> </td><td class="ECTS">3</td></tr>
-					</tbody>
-				</table>
+    <h2>Semestre 1</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Cours</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Applications professionnelles</td><td></td><td>3</td></tr>
+        <tr><td>Anglais</td><td></td><td>3</td></tr>
+        <tr><td>Économétrie</td><td>Yannick Le Pen</td><td>6</td></tr>
+        <tr><td>Macroéconomie</td><td>Anne Epaulard</td><td>3</td></tr>
+        <tr><td>Gestion de portefeuille</td><td>Philippe Bernard</td><td>3</td></tr>
+        <tr><td>Produits dérivés</td><td>Jérôme Mathis</td><td>3</td></tr>
+        <tr><td>Calcul stochastique</td><td>Jérôme Mathis</td><td>3</td></tr>
+        <tr><td>Diagnostic financier des entreprises</td><td>Hervé de Mones</td><td>3</td></tr>
+        <tr><td>Informatique appliquée à la finance</td><td>4 intervenants</td><td>3</td></tr>
+      </tbody>
+    </table>
+    </div>
 
-				<P style="margin-top:2em"> <B> Majeure Finance d'entreprise  </B>
+    <h2>Semestre 2 — Majeure Finance de Marché</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Cours</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Applications professionnelles</td><td></td><td>3</td></tr>
+        <tr><td>Microéconomie</td><td>Franck Bien</td><td>6</td></tr>
+        <tr><td>Applications financières en Python</td><td>Sylvain Benoit</td><td>3</td></tr>
+        <tr><td>Gestion des risques</td><td></td><td>3</td></tr>
+        <tr><td>Introduction à Matlab</td><td>Kevin Beaubrun</td><td>3</td></tr>
+        <tr><td>UE mémoire</td><td></td><td>3</td></tr>
+      </tbody>
+      <thead><tr><th>Cours optionnel</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Analyse factorielle (Matlab)</td><td>Yannick Le Pen</td><td>3</td></tr>
+        <tr><td>Modélisation des risques (Matlab)</td><td></td><td>3</td></tr>
+        <tr><td>Applications financières en R</td><td>Mabrouk Chetouane</td><td>3</td></tr>
+        <tr><td>Introduction à C#</td><td>Mohamed Kadda</td><td>3</td></tr>
+      </tbody>
+    </table>
+    </div>
 
-				<table>
-					<thead>
-						<tr><td class="Cours">Cours</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td><tr>
-					</thead>
-					<tbody>
-                        <tr><td class="Cours">Economie de l'énergie et de l'environnement II</td><td class="Enseignant"> <a href="https://cgemp.dauphine.fr/fr/lequipe/enseignants-chercheurs/anna-cretti.html" class="liens" target="_blank"> Ana Creti</a></td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Microéconomie</td><td class="Enseignant">  <a href="https://sites.google.com/site/bertrandvilleneuvedauphine/" class="liens" target="_blank"> Bertrand Villeneuve</a> </td><td class="ECTS">6</td></tr>
-                        <tr><td class="Cours">Evaluation d'entreprise</td><td class="Enseignant">Stéphanie Abboud, <a href="https://www.linkedin.com/in/herv%C3%A9-de-mones-d-elbouix-123b4018/" class="liens" target="_blank"> Hervé de Mones</a> </td><td class="ECTS">6</td></tr>
-                        <tr><td class="Cours">Modelisation financière </td><td class="Enseignant">Hugo Gervais </td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Contrôle de gestion stratégique</td><td class="Enseignant"><a href="https://drm.dauphine.fr/fr/drm/membres/detail-cv/profile/didier-bensadon.html" class="liens" target="_blank"> Didier Bensadon </a> </td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Droit des sociétés</td><td class="Enseignant"><a href="https://www.linkedin.com/in/bien-fabrice-bb17a169/?originalSubdomain=fr" class="liens" target="_blank"> Fabrice Bien</a></td><td class="ECTS">3</td></tr>
-						<tr><td class="Cours">UE mémoire</td><td class="Enseignant"></td><td class="ECTS">3</td><tr>
-					</tbody>
-					<thead>
-                        <tr><td class="Cours">Cours Optionnel</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td></tr>
-					</thead>
-					<tbody>
-                        <tr><td class="Cours">Intermediation financière</td><td class="Enseignant"> François Marini</td><td class="ECTS">3</td></tr>
-                        <tr><td class="Cours">Théorie de la finance d'entreprise</td><td class="Enseignant"><a href="https://sites.google.com/site/fredericlossdauphine/" class="liens" target="_blank"> Frederic Loss</a></td><td class="ECTS">3</td></tr>
-					</tbody>
-				</table>
-				
-			</article>
-		
-		
-		</section>
-     
+    <h2>Semestre 2 — Majeure Finance d'entreprise</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Cours</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Applications professionnelles</td><td></td><td>3</td></tr>
+        <tr><td>Microéconomie</td><td>Franck Bien</td><td>6</td></tr>
+        <tr><td>Évaluation d'entreprise</td><td>S. Abboud, H. de Mones</td><td>6</td></tr>
+        <tr><td>Modélisation financière</td><td>Hugo Gervais</td><td>3</td></tr>
+        <tr><td>Contrôle de gestion stratégique</td><td>Didier Bensadon</td><td>3</td></tr>
+        <tr><td>Théorie de la finance d'entreprise</td><td>Frédéric Loss</td><td>3</td></tr>
+        <tr><td>Droit des sociétés</td><td>Fabrice Bien</td><td>3</td></tr>
+        <tr><td>UE mémoire</td><td></td><td>3</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h1 id="Formation_Initiale">Formation Initiale</h1>
+
+    <h2>Semestre 1</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Cours</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Anglais</td><td>Deirdre Gilfedder</td><td>3</td></tr>
+        <tr><td>Économétrie</td><td>Y. Le Pen, M. Bessec</td><td>6</td></tr>
+        <tr><td>Macroéconomie</td><td>Anne Epaulard</td><td>3</td></tr>
+        <tr><td>Économie de l'énergie et de l'environnement I</td><td>S. Meritet, S. Monjon</td><td>3</td></tr>
+        <tr><td>Gestion de portefeuille</td><td>Philippe Bernard</td><td>3</td></tr>
+        <tr><td>Produits dérivés</td><td>Jérôme Mathis</td><td>3</td></tr>
+        <tr><td>Calcul stochastique</td><td>Jérôme Mathis</td><td>3</td></tr>
+        <tr><td>Diagnostic financier des entreprises</td><td>Hervé de Mones</td><td>3</td></tr>
+        <tr><td>Informatique appliquée à la finance</td><td>4 intervenants</td><td>3</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Semestre 2 — Majeure Finance de Marché (Formation initiale)</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Cours</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Éco. énergie et environnement II</td><td>Ana Creti</td><td>3</td></tr>
+        <tr><td>Microéconomie</td><td>Bertrand Villeneuve</td><td>6</td></tr>
+        <tr><td>Applications financières en Python</td><td>S. Benoit, A. Niedermayer</td><td>3</td></tr>
+        <tr><td>Gestion des risques</td><td>S. Benoit, G. Vermandel</td><td>3</td></tr>
+        <tr><td>Introduction à Matlab</td><td>K. Beaubrun, A. Desbonnet</td><td>3</td></tr>
+        <tr><td>UE mémoire</td><td></td><td>3</td></tr>
+      </tbody>
+      <thead><tr><th>Cours optionnel</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Analyse factorielle (Matlab)</td><td>Yannick Le Pen</td><td>3</td></tr>
+        <tr><td>Modélisation des risques (Matlab)</td><td>S. Benoit, G. Vermandel</td><td>3</td></tr>
+        <tr><td>Applications financières en R</td><td>Mabrouk Chetouane</td><td>3</td></tr>
+        <tr><td>Introduction à C#</td><td>Mohamed Kadda</td><td>3</td></tr>
+        <tr><td>Financial crisis</td><td>Vasu Vijayraghavan</td><td>3</td></tr>
+        <tr><td>Monetary policy implementation</td><td>Mariana Rojas Breu</td><td>3</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Semestre 2 — Majeure Finance d'entreprise (Formation initiale)</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Cours</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Éco. énergie et environnement II</td><td>Ana Creti</td><td>3</td></tr>
+        <tr><td>Microéconomie</td><td>Bertrand Villeneuve</td><td>6</td></tr>
+        <tr><td>Évaluation d'entreprise</td><td>S. Abboud, H. de Mones</td><td>6</td></tr>
+        <tr><td>Modélisation financière</td><td>Hugo Gervais</td><td>3</td></tr>
+        <tr><td>Contrôle de gestion stratégique</td><td>Didier Bensadon</td><td>3</td></tr>
+        <tr><td>Droit des sociétés</td><td>Fabrice Bien</td><td>3</td></tr>
+        <tr><td>UE mémoire</td><td></td><td>3</td></tr>
+      </tbody>
+      <thead><tr><th>Cours optionnel</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Intermédiation financière</td><td>François Marini</td><td>3</td></tr>
+        <tr><td>Théorie de la finance d'entreprise</td><td>Frédéric Loss</td><td>3</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+  </article>
+
+  <aside class="page-sidebar">
+    <nav class="sidebar-nav">
+      <div class="sidebar-nav-title">Enseignement</div>
+      <ul>
+        <li><a href="Enseignement.php#Credo_pedagogique">Crédo pédagogique</a></li>
+        <li><a href="#M1">Programme M1</a></li>
+        <li><a href="#Formation_Apprentissage">Apprentissage M1</a></li>
+        <li><a href="#Formation_Initiale">Formation initiale M1</a></li>
+        <li><a href="Enseignement_M2.php">Programme M2</a></li>
+      </ul>
+    </nav>
+  </aside>
+</div>
+
+<?php include("Documents/Pied_page.php"); ?>
 </body>
-
-<!-- Pied de page -->
-
-<footer>
-
-	<?php include("Documents/Pied_page.php"); ?>
-
-</footer>
-
-
-
 </html>
-
-

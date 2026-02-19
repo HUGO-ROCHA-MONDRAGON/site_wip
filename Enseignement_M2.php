@@ -1,261 +1,167 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-	
-	
-	<!---------------------------- Paramètres ----------------------------->
-	<?php include("Documents/Param.php"); ?>
+  <?php include("Documents/Param.php"); ?>
 </head>
-	
 <body>
-	<div id="bloc_page">
-	<!---------------------------- En-tête de la page ----------------------------->
-		<header>
-		<!---------------------------- Bannière ----------------------------->
-			
-			<?php include("Documents/Banniere.php"); ?>
-			 
-		 <!---------------------------- MENU ----------------------------->
-		 	 
-			<?php include("Documents/Menu.php"); ?>
-			
-		</header>
-		
-		
-		<!---------------------------- Zone de l'image d'accueil  ----------------------------->
-	
-		<?php include("Documents/News.php"); ?>
-		
-	</div>	
-	
-	
-	<!---------------------------- Contenu de la page  ----------------------------->
-	
-	
-	
-	<div id="bloc_page2">
-	
-		<section id="art_princ">
-		
-			<aside id="asid_nav">
-			
-			
-			
-				<div class="titre_coté">
-					Enseignement
-				</div>
-				<img src="Images/bar.png" />
-		
-				<UL>
-                    <LI> <a href="Enseignement.php#Credo_pedagogique" class="liens_nav"> Crédo pédagogique </a></LI>
-                    <LI> <a href="Enseignement_M1.php#M1" class="liens_nav"> Première année en apprentissage (M1) </a></LI>
-                    <LI> <a href="Enseignement_M2.php#M2" class="liens_nav"> Deuxième année en apprentissage (M2)  </a></LI>
-				</UL>
-			
-			
-			</aside>
-		
-			<article id="art">
-				
-				
-				<h1 id="M2"> Deuxième année en apprentissage (M2) </h1>
 
-				<P> La deuxième année du master 272 IEF propose un cursus d’environ 1000 heures de cours portant sur l'informatique appliquée à la finance, les méthodes quantitatives, la corporate finance, le conseil, les produits dérivés, la gestion de portefeuille, etc. Les enseignants sont en grande majorité des professionnels de la finance. Les enseignements du master mêlent étroitement enseignement magistral et applications, présentation des théories et des concepts et apprentissage des outils professionnels. 
-                    <BR /> En raison de l'importance des applications informatiques dans la finance professionnelle, outre des cours d'informatique, d'économétrie et de méthodes numériques, de nombreux autres cours comportent une part importante d'applications sous VBA, SAS, Matlab etc.</P>
+<?php include("Documents/Banniere.php"); ?>
+<?php include("Documents/Menu.php"); ?>
 
-                    <P style="margin-top:2em"><h1> Informatique pour la finance </h1></P>
-				
-				<table>
-					<thead>
-                        <tr><td class="Cours">Cours</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td></tr>
-					</thead>
-					<tbody>
-                        <tr><td class="Cours">Equity Project Conception via Excel/VBA/Access</td><td class="Enseignant">AKOPCAN Vanig, New Hedge</td><td class="ECTS">4</td></tr>
-                        <tr><td class="Cours">Marchés Financiers sur Reuters</td><td class="Enseignant">ANDROS Natalia, Thomson Reuters</td><td class="ECTS">2</td></tr>
-                        <tr><td class="Cours">Initiation à Matlab</td><td class="Enseignant">BORDENAVE Romain, LCF Rotschild</td><td class="ECTS">2</td></tr>
-                        <tr><td class="Cours">SAS</td><td class="Enseignant">COLAS Stéphane, Datametric</td><td class="ECTS">2</td></tr>
-                        <tr><td class="Cours">VBA et SQL - Applications en finance de marché</td><td class="Enseignant">GENISSON Mathieu, Crédit Agricole</td><td class="ECTS">2</td></tr>
-                        <tr><td class="Cours">Applications financières en C#</td><td class="Enseignant">KADDA Mohamed, Natixis</td><td class="ECTS">4</td></tr>
-                        <tr><td class="Cours">Pricing en C++</td><td class="Enseignant">KERKOUCHE Yacine, BNP ParisBas</td><td class="ECTS">2</td></tr>
-                        <tr><td class="Cours">C</td><td class="Enseignant">TACHAT Dominique, Assas</td><td class="ECTS">2</td></tr>
-                        <tr><td class="Cours">C++</td><td class="Enseignant">TACHAT Dominique, Assas</td><td class="ECTS">2</td></tr>
-					</tbody>
-				</table>
-				
-				<P style="margin-top:2em"><h1> Méthodes quantitatives </h1>
-				
-				<table>
-					<thead>
-                        <tr><td class="Cours">Cours</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td></tr>
-					</thead>
-					<tbody>
-						<tr><td class="Cours">Econométrie Financière</td><TD class="Enseignant">
-							<table class="td_special">
-								<tr><td>BESSEC Marie, Dauphine </td></tr>
-								<tr><td>DUMITRESCU Elena, Université Paris Ouest Nanterre </td></tr>
-							</table>
-							</td><td class="ECTS">4</td></tr>
-						<tr><td class="Cours">Econométrie</td><td class="Enseignant">LE PEN Yannick, Dauphine</td><td class="ECTS">2</td><tr>
-					</tbody>
-				</table>
-				
-				<P style="margin-top:2em"><h1> Corporate </h1>
+<section class="hero-sm">
+  <h1>Enseignement — M2</h1>
+  <p>Programme de deuxième année en apprentissage</p>
+</section>
 
-				<table>
-					<thead>
-						<tr><td class="Cours">Cours</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td><tr>
-					</thead>
-					<tbody>
-						<tr><td class="Cours">Valeur Economique de l'Entreprise</td><td class="Enseignant">CHAPALAIN Gérard, FAS Conseil</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">CFA Investment Challenge</td><td class="Enseignant">CHAPALAIN Gérard, FAS Conseil</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Financement des entreprises à long-terme</td><td class="Enseignant">ORIEZ Philippe, Caisse centrale du
-						crédit immobilier-3CIF</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Analyse Financière des Institutions Financières</td><td class="Enseignant">MARTIN Carine, ACENSI NEXFIN</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Gestion de Trésorerie</td><td class="Enseignant">LAURENT Emmanuel, ACOSS</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Contentieux des Contrats Financiers et Bancaires</td><td class="Enseignant">GROSSMAN Lionel, BNP ParisBas</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Structure du Capital et Financement de l'Entreprise</td><td class="Enseignant">GUEGUEN Simon, Dauphine</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Private Equity</td><td class="Enseignant">MASSUT François , BPI France Investissement</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Fusion Acquisitions</td><td class="Enseignant">MELKA Lionel, Bernheim, Dreyfus & co</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Six Sigma</td><td class="Enseignant">EQUINOXE COGNIZANT</td><td class="ECTS">4</td><tr>
-						<tr><td class="Cours">Financial Modelling</td><td class="Enseignant">GERVAIS Hugo, GDF SUEZ Energie service</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Options Réelles, Investissement et Restructurations</td><TD class="Enseignant">
-							<table class="td_special">
-								<tr><td>PHILIPPE Henri, Accuracy </td></tr>
-								<tr><td>KANYINDA Alois, NEOMA </td></tr>
-							</table>
-							</td><td class="ECTS">2</td></tr>
-							<tr><td class="Cours">Convaincre son Auditoire</td><TD class="Enseignant">
-							<table class="td_special">
-								<tr><td>ARROUA Olivier, Selenis </td></tr>
-								<tr><td>TANGUY Romain, Groupama </td></tr>
-							</table>
-							</td><td class="ECTS">4</td></tr>
-					</tbody>
-				</table>
-				
-				<P style="margin-top:2em"><h1> Crédit et obligations </h1>
-				
-				<table>
-					<thead>
-						<tr><td class="Cours">Cours</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td><tr>
-					</thead>
-					<tbody>
-						<tr><td class="Cours">Produits et Gestion Obligataires</td><td class="Enseignant">PELISSOU Jean Michel, Sarl IFYP</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Modèle de taux</td><td class="Enseignant">AKOPCAN Vanig, New Hedge</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Produits Structurés de Taux et Gestion de la Dette d'Entreprise</td><td class="Enseignant">DELAGE Sébastien, BRED</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Rating des entreprises et des actifs financiers</td><TD class="Enseignant">
-							<table class="td_special">
-								<tr><td>JUILLIARD Marc Philippe, Fitch</td></tr>
-								<tr><td>PAINVIN Nicolas, Fitch </td></tr>
-								<tr><td>RICORDEAU Emmanuelle, Fitch </td></tr>
-							</table>
-							</td><td class="ECTS">2</td></tr>
-					</tbody>
-				</table>
-				
-				<P style="margin-top:2em"><h1> Produits dérivés et risques </h1>
-				
-				<table>
-					<thead>
-						<tr><td class="Cours">Cours</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td><tr>
-					</thead>
-					<tbody>
-						<tr><td class="Cours">Calculs stochastiques et applications financières</td><td class="Enseignant">ROCHDI Abdelfattah</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Gestion des Risques et Trading des Produits Dérivés</td><td class="Enseignant">HAMEL Mathieu, Q-Hedge technologies</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Options et Produits Dérivés</td><td class="Enseignant">LEONARDI Marie Pascale, Banque Centrale Européenne</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Obligations Convertibles et Produits Structurées</td><td class="Enseignant">GIORDAN Philippe, Kredietrust Luxembourg</td><td class="ECTS">2</td><tr>	
-						<tr><td class="Cours">Produits et Fonds Structurés</td><td class="Enseignant">ZAMBONI Fabrice, Caisse des dépôts et consignations</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Forex : stratégies </td><td class="Enseignant">DE GOURNAY Guillaume, JP Morgan</td><td class="ECTS">2</td><tr>
-					</tbody>
-				</table>
-				
-				<P style="margin-top:2em"><h1> Asset management </h1>
-				
-				<table>
-					<thead>
-						<tr><td class="Cours">Cours</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td><tr>
-					</thead>
-					<tbody>
-						<tr><td class="Cours">Allocations d'Actifs et Mesures de Performance</td><td class="Enseignant">GILLET Philippe, Dauphine</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Allocation Stratégique Globale</td><td class="Enseignant">COSTA Claude, Kredietrust Luxembourg</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Choix de portefeuille et cycle de vie</td><td class="Enseignant">EL MEKKAOUI Najat, Dauphine</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Gestion Quantitative avec MATLAB</td><td class="Enseignant">BORDENAVE Romain, LCF Rotschild</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Hedge Funds</td><td class="Enseignant">RAGOT Fabien, BNP ParisBas</td><td class="ECTS">2</td><tr>
-						<tr><td class="Cours">Applied Quantitative Portfolio Management</td><td class="Enseignant">MAILLET Bertrand, Dauphine - ABN AMRO</td><td class="ECTS">2</td><tr>
-					</tbody>
-				</table>
-				
-				<P style="margin-top:2em"><h1> Gestion Quantitative et Trading </h1>
-				
-				<table>
-					<thead>
-						<tr><td class="Cours">Cours</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td><tr>
-					</thead>
-					<tbody>
-							<tr><td class="Cours">Gestion Quantitative</td><TD class="Enseignant">
-							<table class="td_special">
-								<tr><td>MERHY Chafic, Natixis Asset management</td></tr>
-								<tr><td>IELPO Florian, Lombard Odier Asset Management  </td></tr>
-								<tr><td>GARCIN Matthieu, Natixis Asset management </td></tr>
-								<tr><td>CHETOUANE Mabrouk, IHS Global</td></tr>
-							</table>
-							</td><td class="ECTS">4</td></tr>
-						<tr><td class="Cours">Stratégies Quantitatives Tactiques</td><td class="Enseignant">BRIERE Marie, Dauphine - AMUNDI</td><td class="ECTS">2</td><tr>
-							<tr><td class="Cours">Commodities Finance</td><TD class="Enseignant">
-							<table class="td_special">
-								<tr><td>CHEVALLIER Julien, Dauphine </td></tr>
-								<tr><td>IELPO Florian, Lombard Odier Asset Management  </td></tr>
-							</table>
-							</td><td class="ECTS">4</td></tr>
-                        <tr><td class="Cours">Trading des produits de taux</td><td class="Enseignant">BAUBIGEAT Charles , Natixis</td><td class="ECTS">2</td></tr>
-                        <tr><td class="Cours">Financial Modelling</td><td class="Enseignant">GERVAIS Hugo, GDF SUEZ Energie service</td><td class="ECTS">2</td></tr>
-                        <tr><td class="Cours">Building an investment process</td><td class="Enseignant">PALLANCA Laurent, Lombard Odier</td><td class="ECTS">2</td></tr>
-					</tbody>
-				</table>
-				
-				<P style="margin-top:2em"><h1> Gestion des risques </h1>
-				
-				<table>
-					<thead>
-                        <tr><td class="Cours">Cours</td><td class="Enseignant">Enseignant</td><td class="ECTS">ECTS</td></tr>
-					</thead>
-					<tbody>
-                        <tr><td class="Cours">Gestion Assurantielle</td><td class="Enseignant">GRATIOT François, Crédit Agricole Assrances</td><td class="ECTS">2</td></tr>
-                        <tr><td class="Cours">Risques, contagions et allocation d'actifs</td><td class="Enseignant">MERHY Chafic, Natixis Asset management</td><td class="ECTS">2</td></tr>
-                        <tr><td class="Cours">Gestion du Risque de Crédit</td><td class="Enseignant">CHARPENTIER Thierry, First Finance</td><td class="ECTS">2</td></tr>
-                        <tr><td class="Cours">Investissement et Gestion des Risques</td><td class="Enseignant">BOUDGIT Azzedine, Natixis</td><td class="ECTS">2</td></tr>
-                        <tr><td class="Cours">Gestion des risques électricité</td><td class="Enseignant">GOUSSEBAILE Jean, EDF Trading</td><td class="ECTS">2</td></tr>
-                        <tr><td class="Cours">Modèles de scoring</td><td class="Enseignant">SILVESTRI Catherine, Estia</td><td class="ECTS">2</td></tr>					
-					</tbody>
-				</table>
-				
-				
-				
-                    <P style="margin-top:2em;"> <B>  Un contrat pédagogique flexible </B></P>
-                    <P> Les étudiants doivent d’abord choisir une orientation finance d’entreprise, finance de marché ou finance quantitative. Une fois ce choix effectué, les étudiants se construisent un contrat « à la carte » afin de renforcer ou de diversifier leur orientation initiale.</P>
+<div class="page-body">
+  <article class="page-article">
 
+    <h1 id="M2">Deuxième année en apprentissage (M2)</h1>
+    <p>La deuxième année du master 272 EIF propose un cursus d'environ 1 000 heures de cours portant sur l'informatique appliquée à la finance, les méthodes quantitatives, la corporate finance, le conseil, les produits dérivés, la gestion de portefeuille, etc. Les enseignants sont en grande majorité des professionnels de la finance.</p>
 
-				
-			</article>
-			
-		
-		
-		</section>
+    <h2>Informatique pour la finance</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Cours</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Equity Project (Excel/VBA/Access)</td><td>V. Akopcan, New Hedge</td><td>4</td></tr>
+        <tr><td>Marchés Financiers sur Reuters</td><td>N. Andros, Thomson Reuters</td><td>2</td></tr>
+        <tr><td>Initiation à Matlab</td><td>R. Bordenave, LCF Rothschild</td><td>2</td></tr>
+        <tr><td>SAS</td><td>S. Colas, Datametric</td><td>2</td></tr>
+        <tr><td>VBA et SQL — Finance de marché</td><td>M. Genisson, Crédit Agricole</td><td>2</td></tr>
+        <tr><td>Applications financières en C#</td><td>M. Kadda, Natixis</td><td>4</td></tr>
+        <tr><td>Pricing en C++</td><td>Y. Kerkouche, BNP Paribas</td><td>2</td></tr>
+        <tr><td>C</td><td>D. Tachat, Assas</td><td>2</td></tr>
+        <tr><td>C++</td><td>D. Tachat, Assas</td><td>2</td></tr>
+      </tbody>
+    </table>
+    </div>
 
-	
-	
+    <h2>Méthodes quantitatives</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Cours</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Économétrie Financière</td><td>M. Bessec (Dauphine), E. Dumitrescu (Paris Ouest)</td><td>4</td></tr>
+        <tr><td>Économétrie</td><td>Y. Le Pen, Dauphine</td><td>2</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Corporate</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Cours</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Valeur Économique de l'Entreprise</td><td>G. Chapalain, FAS Conseil</td><td>2</td></tr>
+        <tr><td>CFA Investment Challenge</td><td>G. Chapalain, FAS Conseil</td><td>2</td></tr>
+        <tr><td>Financement des entreprises LT</td><td>P. Oriez, 3CIF</td><td>2</td></tr>
+        <tr><td>Analyse Financière des IF</td><td>C. Martin, Acensi Nexfin</td><td>2</td></tr>
+        <tr><td>Gestion de Trésorerie</td><td>E. Laurent, ACOSS</td><td>2</td></tr>
+        <tr><td>Contentieux Contrats Financiers</td><td>L. Grossman, BNP Paribas</td><td>2</td></tr>
+        <tr><td>Structure du Capital</td><td>S. Gueguen, Dauphine</td><td>2</td></tr>
+        <tr><td>Private Equity</td><td>F. Massut, BPI France</td><td>2</td></tr>
+        <tr><td>Fusions &amp; Acquisitions</td><td>L. Melka, Bernheim Dreyfus</td><td>2</td></tr>
+        <tr><td>Six Sigma</td><td>Equinoxe Cognizant</td><td>4</td></tr>
+        <tr><td>Financial Modelling</td><td>H. Gervais, GDF Suez</td><td>2</td></tr>
+        <tr><td>Options Réelles &amp; Restructurations</td><td>H. Philippe (Accuracy), A. Kanyinda (NEOMA)</td><td>2</td></tr>
+        <tr><td>Convaincre son Auditoire</td><td>O. Arroua (Selenis), R. Tanguy (Groupama)</td><td>4</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Crédit et obligations</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Cours</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Produits et Gestion Obligataires</td><td>J.M. Pelissou, IFYP</td><td>2</td></tr>
+        <tr><td>Modèle de taux</td><td>V. Akopcan, New Hedge</td><td>2</td></tr>
+        <tr><td>Produits Structurés de Taux</td><td>S. Delage, BRED</td><td>2</td></tr>
+        <tr><td>Rating entreprises et actifs</td><td>M.P. Juilliard, N. Painvin, E. Ricordeau (Fitch)</td><td>2</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Produits dérivés et risques</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Cours</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Calculs stochastiques appliqués</td><td>A. Rochdi</td><td>2</td></tr>
+        <tr><td>Trading des Produits Dérivés</td><td>M. Hamel, Q-Hedge</td><td>2</td></tr>
+        <tr><td>Options et Produits Dérivés</td><td>M.P. Leonardi, BCE</td><td>2</td></tr>
+        <tr><td>Obligations Convertibles</td><td>P. Giordan, Kredietrust</td><td>2</td></tr>
+        <tr><td>Produits et Fonds Structurés</td><td>F. Zamboni, Caisse des dépôts</td><td>2</td></tr>
+        <tr><td>Forex : stratégies</td><td>G. De Gournay, JP Morgan</td><td>2</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Asset management</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Cours</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Allocations d'Actifs et Performance</td><td>P. Gillet, Dauphine</td><td>2</td></tr>
+        <tr><td>Allocation Stratégique Globale</td><td>C. Costa, Kredietrust</td><td>2</td></tr>
+        <tr><td>Choix de portefeuille et cycle de vie</td><td>N. El Mekkaoui, Dauphine</td><td>2</td></tr>
+        <tr><td>Gestion Quantitative (Matlab)</td><td>R. Bordenave, LCF Rothschild</td><td>2</td></tr>
+        <tr><td>Hedge Funds</td><td>F. Ragot, BNP Paribas</td><td>2</td></tr>
+        <tr><td>Applied Quant Portfolio Management</td><td>B. Maillet, Dauphine / ABN AMRO</td><td>2</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Gestion Quantitative et Trading</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Cours</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Gestion Quantitative</td><td>C. Merhy (Natixis AM), F. Ielpo (Lombard Odier), M. Garcin (Natixis AM), M. Chetouane (IHS)</td><td>4</td></tr>
+        <tr><td>Stratégies Quantitatives Tactiques</td><td>M. Briere, Dauphine / Amundi</td><td>2</td></tr>
+        <tr><td>Commodities Finance</td><td>J. Chevallier (Dauphine), F. Ielpo (Lombard Odier)</td><td>4</td></tr>
+        <tr><td>Trading produits de taux</td><td>C. Baubigeat, Natixis</td><td>2</td></tr>
+        <tr><td>Financial Modelling</td><td>H. Gervais, GDF Suez</td><td>2</td></tr>
+        <tr><td>Building an investment process</td><td>L. Pallanca, Lombard Odier</td><td>2</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Gestion des risques</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Cours</th><th>Enseignant</th><th>ECTS</th></tr></thead>
+      <tbody>
+        <tr><td>Gestion Assurantielle</td><td>F. Gratiot, Crédit Agricole Assurances</td><td>2</td></tr>
+        <tr><td>Risques, contagions et allocation</td><td>C. Merhy, Natixis AM</td><td>2</td></tr>
+        <tr><td>Gestion du Risque de Crédit</td><td>T. Charpentier, First Finance</td><td>2</td></tr>
+        <tr><td>Investissement et Gestion des Risques</td><td>A. Boudgit, Natixis</td><td>2</td></tr>
+        <tr><td>Gestion risques électricité</td><td>J. Goussebaile, EDF Trading</td><td>2</td></tr>
+        <tr><td>Modèles de scoring</td><td>C. Silvestri, Estia</td><td>2</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <div class="info-box" style="margin-top:2rem;">
+      <strong>Un contrat pédagogique flexible</strong><br>
+      Les étudiants choisissent une orientation finance d'entreprise, finance de marché ou finance quantitative, puis se construisent un contrat « à la carte » afin de renforcer ou de diversifier leur orientation initiale.
+    </div>
+
+  </article>
+
+  <aside class="page-sidebar">
+    <nav class="sidebar-nav">
+      <div class="sidebar-nav-title">Enseignement</div>
+      <ul>
+        <li><a href="Enseignement.php#Credo_pedagogique">Crédo pédagogique</a></li>
+        <li><a href="Enseignement_M1.php">Programme M1</a></li>
+        <li><a href="#M2">Programme M2</a></li>
+      </ul>
+    </nav>
+  </aside>
+</div>
+
+<?php include("Documents/Pied_page.php"); ?>
 </body>
-
-<!-- Pied de page -->
-
-<footer>
-
-	<?php include("Documents/Pied_page.php"); ?>
-
-</footer>
-
-
-
 </html>
-
-

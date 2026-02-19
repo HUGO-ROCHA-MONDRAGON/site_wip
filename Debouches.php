@@ -1,176 +1,89 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-
-
-	
-
-	<!---------------------------- Paramètres ----------------------------->
-	<?php include("Documents/Param.php"); ?>
-	
-	<!----------------------------  Graphique  ---------------------------->
-
-	<script type="text/javascript" src="https://www.google.com/jsapi"></script>
-    <script type="text/javascript">
-      google.load("visualization", "1", {packages:["corechart"]});
-      google.setOnLoadCallback(drawChart);
-      function drawChart() {
-
-        var data = google.visualization.arrayToDataTable([
-          ['Emploi', 'pc'],
-          ['CDI',     43],
-          ['CDD',      6],
-          ['VIE',  5],
-          ['Stage', 11],
-          ["Poursuite d'études",    22],
-		  ["Recherche d'emploi",    13]
-        ]);
-
-        var options = {
-          title: 'Situation des étudiants de la promotion 2017 - 2018'
-        };
-
-        var chart = new google.visualization.PieChart(document.getElementById('piechart'));
-
-        chart.draw(data, options);
-      }
-    </script>
-	
-	
-
-    </head>
-		
-	
+  <?php include("Documents/Param.php"); ?>
+</head>
 <body>
-	<div id="bloc_page">
-	<!---------------------------- En-tête de la page ----------------------------->
-		<header>
-		
-		<!---------------------------- Bannière ----------------------------->
 
-		<?php include("Documents/Banniere.php"); ?>
-		
-		<!---------------------------- Menu ----------------------------->
-		
-		<?php include("Documents/Menu.php"); ?>
-		</header>
-		
-		
-		<!---------------------------- Zone de l'image d'accueil  ----------------------------->
-	
-		<?php include("Documents/News.php"); ?>
-		
-		
-	</div>	
-	
-	
-	<!---------------------------- Contenu de la page  ----------------------------->
-	
-	
-	
-	<div id="bloc_page2">
-	
-		<section id="art_princ">
-		
-			<aside id="asid_nav">
-			
-			
-			
-				<div class="titre_coté">
-					Débouchés
-				</div>
-				<img src="Images/bar.png" />
-		
-				
-				<UL>
-                    <LI> <a href="#Debouches" class="liens_nav"> Débouchés </a></LI>
-                    <LI> <a href="#Temoignages" class="liens_nav"> Témoignages </a></LI>
-				</UL>
-			
-			</aside>
-		
-			<article id="art">
-				
-				<h1 id="Debouches"> Débouchés </h1>
-				
-				<P> Le Master Ingénierie Économique & Financière de Dauphine a pour vocation de préparer ses étudiants aux métiers de la finance de marchés, de la gestion de risques et de la finance d’entreprise.
-                    <br /> Ainsi, les élèves du Master 272 se destinent à des carrières très diversifiées parmi lesquels nous pouvons citer les métiers suivants : </P>
-				
-				<UL>
-					<LI> Analyste crédit </LI>
-					<LI> Analyste equity </LI>
-					<LI> Analyste M&A </LI>
-					<LI> Analyste quantitatif   </LI>
-					<LI> Audit & Conseil</LI>
-					<LI> Banquier privé  </LI>
-					<LI> Broker </LI>
-					<LI> Chargé d'études </LI>
-					<LI> Consultant en stratégies financières </LI>
-					<LI> Economiste de marché </LI>
-					<LI> Gérant de portefeuille </LI>
-                    <LI> Graduate analyst</LI>
-					<LI> IT Quant </LI>
-                    <LI> Négociateur taux</LI>
-					<LI> Risk Manager </LI>
-					<LI> Sales </LI>
-					<LI> Structureur </LI>
-					<LI> Trader... </LI>	
-				</UL>
-				
-				
-                        <P>  <h1 style="text-align:left;"> Quelques chiffres à la sortie du Master </h1></P>
-                        <P> Une enquête sur les débouchés professionnels du Master 272 a été réalisée en novembre 2018 auprès des étudiants de la promotion 2017-2018.</P>
-                        
-				<div id="piechart" style="width: 600px; height: 300px;"></div>
-                        
-                        <P> Notons que 85% des étudiants estiment que leur poste actuel correspond à leurs attentes professionnelles.</P>
+<?php include("Documents/Banniere.php"); ?>
+<?php include("Documents/Menu.php"); ?>
 
-                        <P style="margin-bottom:3em;"> N’oublions pas que le Master 272 est très bien représenté à l’étranger où de plus en plus d’étudiants y réalisent de brillantes carrières.</P>
+<section class="hero-sm">
+  <h1>Débouchés</h1>
+  <p>Les métiers de la finance après le master 272 EIF</p>
+</section>
 
-				
-				
-				<h1 id="Temoignages" style="margin-bottom:35px"> Témoignages </h1>
-				
-				
-				<!--<P class="Temoignage_nom"> <B> Leslie Selamme </B> - promotion 2019/2020 </P>
-                        <P class="Temoignage">  "Assistante Business Manager chez Natixis. </P>
-												<br /> Blabla"-->
-                        
-                <P class="Temoignage_nom">  <B> Julien Saint Georges – M&A - Nomura </B> - promotion 2012/2013</P>
-				<P class="Temoignage"> "Après un M1 IEF effectué en apprentissage chez Alcatel-Lucent, au sein de l’équipe Project Finance, j’ai choisi d’effectuer une année de césure avec un stage en Fonds Mezzanine à la BPI puis en Private Equity chez Edmond de Rothschild Investment Partners. 
-				<br /> J’ai privilégié le Master 2 IEF pour la qualité et la technicité des enseignements en Corporate Finance, essentiellement dispensés par des professionnels.
-				<br /> Suite à ce Master, je me suis orienté vers un stage de fin d’études en M&A dans l’équipe Environnement, Transport & Infrastructure de BNP Paribas, dont le Directeur intervient chaque année dans le Master dans le cadre du cours de M&A de Lionel Melka. 
-                <br /> Diplômé de la promotion 2013, j’ai ainsi pu intégrer les processus de recrutement en M&A des principales banques internationales et je vais rejoindre prochainement l’équipe Investment Banking de Nomura en CDI."</P>
-                        
-                        
-                <P class="Temoignage_nom">  <B> Marc GALLULA   </B> - promotion 2007/2008 </P>
-                <P class="Temoignage">  "Je suis vendeur Taux, dérivés et structurés à la Banque Postale.
-                <br /> Le master m’a apporté la maitrise des instruments dérivés et structurés de taux très utiles à mon activité de vendeur. L’aspect très quantitatif du master me permet d’être à l’aise avec les traders pour com¬prendre les pricing et répercuter l’information au client.</P>
-                        
-                <P class="Temoignage_nom"> <B> Jeremy GOLDMAN </B> - promotion 2006/2007 </P>
-                <P class="Temoignage">  "Ingénieur Financier (Recherche Quantitative) chez BNP Paribas Assurance. 
-				<br /> Mon travail consiste à effectuer une sélection/validation de modèles mathématiques puis, designer et implémenter des outils de pricing pour la structuration des produits financiers ou d’assurance complexes. 
-				<br /> Le Master m’a apporté une première approche quantitative de la finance, via son programme assez dense. Il m’a aussi apporté les outils pour approfondir mes connaissances dans ce domaine ce que j’ai réalisé en poursuivant sur un second Master en Maths Appliquées."</P>
+<div class="page-body">
+  <article class="page-article">
 
-			</article>
-					
-		
-		</section>
+    <h1 id="Debouches">Débouchés</h1>
+    <p>Le Master Ingénierie Économique &amp; Financière de Dauphine a pour vocation de préparer ses étudiants aux métiers de la finance de marchés, de la gestion de risques et de la finance d'entreprise. Les élèves du Master 272 se destinent à des carrières très diversifiées :</p>
 
+    <div class="tags-wrap">
+      <span class="tag">Analyste crédit</span>
+      <span class="tag">Analyste equity</span>
+      <span class="tag">Analyste M&amp;A</span>
+      <span class="tag">Analyste quantitatif</span>
+      <span class="tag">Audit &amp; Conseil</span>
+      <span class="tag">Banquier privé</span>
+      <span class="tag">Broker</span>
+      <span class="tag">Chargé d'études</span>
+      <span class="tag">Consultant stratégie</span>
+      <span class="tag">Économiste de marché</span>
+      <span class="tag">Gérant de portefeuille</span>
+      <span class="tag">Graduate analyst</span>
+      <span class="tag">IT Quant</span>
+      <span class="tag">Négociateur taux</span>
+      <span class="tag">Risk Manager</span>
+      <span class="tag">Sales</span>
+      <span class="tag">Structureur</span>
+      <span class="tag">Trader</span>
     </div>
-	
+
+    <h2>Quelques chiffres (promotion 2017-2018)</h2>
+    <p>Une enquête a été réalisée en novembre 2018 auprès des étudiants de la promotion 2017-2018 :</p>
+    <ul>
+      <li><strong>43%</strong> en CDI</li>
+      <li><strong>6%</strong> en CDD</li>
+      <li><strong>5%</strong> en VIE</li>
+      <li><strong>11%</strong> en stage</li>
+      <li><strong>22%</strong> en poursuite d'études</li>
+      <li><strong>13%</strong> en recherche d'emploi</li>
+    </ul>
+    <p><strong>85% des étudiants</strong> estiment que leur poste correspond à leurs attentes professionnelles. Le Master 272 est très bien représenté à l'étranger où de plus en plus d'étudiants y réalisent de brillantes carrières.</p>
+
+    <h1 id="Temoignages">Témoignages</h1>
+
+    <div class="testimonials-grid">
+      <div class="testimonial">
+        <p>Après un M1 EIF effectué en apprentissage chez Alcatel-Lucent, au sein de l'équipe Project Finance, j'ai choisi d'effectuer une année de césure avec un stage en Fonds Mezzanine à la BPI puis en Private Equity chez Edmond de Rothschild Investment Partners. J'ai privilégié le Master 2 EIF pour la qualité et la technicité des enseignements en Corporate Finance. Suite à ce Master, j'ai pu intégrer les processus de recrutement en M&amp;A des principales banques internationales et rejoindre l'équipe Investment Banking de Nomura en CDI.</p>
+        <div class="testimonial-author">Julien Saint Georges<span>M&amp;A — Nomura · Promo 2012/2013</span></div>
+      </div>
+
+      <div class="testimonial">
+        <p>Je suis vendeur Taux, dérivés et structurés à la Banque Postale. Le master m'a apporté la maîtrise des instruments dérivés et structurés de taux très utiles à mon activité de vendeur. L'aspect très quantitatif du master me permet d'être à l'aise avec les traders pour comprendre les pricing et répercuter l'information au client.</p>
+        <div class="testimonial-author">Marc Gallula<span>Vendeur Taux — La Banque Postale · Promo 2007/2008</span></div>
+      </div>
+
+      <div class="testimonial">
+        <p>Ingénieur Financier (Recherche Quantitative) chez BNP Paribas Assurance. Mon travail consiste à effectuer une sélection/validation de modèles mathématiques puis designer et implémenter des outils de pricing pour la structuration des produits financiers ou d'assurance complexes. Le Master m'a apporté une première approche quantitative de la finance, via son programme assez dense.</p>
+        <div class="testimonial-author">Jeremy Goldman<span>Recherche Quantitative — BNP Paribas · Promo 2006/2007</span></div>
+      </div>
+    </div>
+
+  </article>
+
+  <aside class="page-sidebar">
+    <nav class="sidebar-nav">
+      <div class="sidebar-nav-title">Débouchés</div>
+      <ul>
+        <li><a href="#Debouches">Métiers</a></li>
+        <li><a href="#Temoignages">Témoignages</a></li>
+      </ul>
+    </nav>
+  </aside>
+</div>
+
+<?php include("Documents/Pied_page.php"); ?>
 </body>
-
-<!-- Pied de page -->
-
-<footer>
-	
-	<?php include("Documents/Pied_page.php"); ?>
-
-</footer>
-
-
-
 </html>
-
-

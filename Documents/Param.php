@@ -1,22 +1,9 @@
-	<meta charset="utf-8" />
-		<!--[if lt IE 9]>
-		<script
-		src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-		<![endif]-->
-	<link rel="stylesheet" href="Documents/style.css" />
-	<!--<link rel="shortcut icon" type="image/png" href="/images/Icone.png" /> <!-- Pour l'icone-->
-	<title> Dauphine Master IEF 272 - Ingénierie Economique et Financière - Université Paris Dauphine </title>
-	
-		
-		
-		<!-- Police -->
-		<link href='http://fonts.googleapis.com/css?family=Raleway' rel='stylesheet' type='text/css'>
-		<link href='http://fonts.googleapis.com/css?family=PT+Sans' rel='stylesheet' type='text/css'>
-		
-		
-	</head>
-		<!--[if IE 6 ]><body class="ie6 old_ie"><![endif]-->
-		<!--[if IE 7 ]><body class="ie7 old_ie"><![endif]-->
-		<!--[if IE 8 ]><body class="ie8"><![endif]-->
-		<!--[if IE 9 ]><body class="ie9"><![endif]-->
-		<!--[if !IE]><!--><body><!--<![endif]-->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Master 272 Ingénierie Économique et Financière — Université Paris Dauphine-PSL. Formation en finance de marché, gestion des risques et finance d'entreprise." />
+  <meta name="keywords" content="Dauphine, master, finance, ingénierie financière, apprentissage, économie, quantitatif" />
+  <title>Master 272 EIF — Ingénierie Économique et Financière | Paris Dauphine-PSL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="Documents/style.css" />
