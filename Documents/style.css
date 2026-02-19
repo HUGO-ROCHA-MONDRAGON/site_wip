@@ -1,0 +1,1230 @@
+﻿
+/**************************** MISE EN PAGE GENERALE ***********************************/
+
+
+/* Mise en forme du body */
+
+body
+{
+	font-family: 'PT Sans','Raleway', sans-serif;
+	padding-bottom:10px;
+	padding-top:3x;
+	background-color:#ffffff;
+}
+
+/* Mise en forme de la première partie de la page : Bannière + menu  */
+
+#bloc_page
+{
+    width: 900px ;
+    margin: auto;
+	padding-bottom: 10px;
+	background-color:#FFFFFF; 
+	min-height: 60px;	
+}
+
+/**************************** BANNIERE ***********************************/
+
+/* Mise en forme de la bannière */
+
+#Bannière
+{
+	background-color:white;
+	margin-bottom:12px;
+}
+
+
+	/*  Mise en forme de la partie gauche de la bannière = Logos 272 */
+	#banniere_gauche
+	{
+		display: inline-block;
+		text-align: left;
+		vertical-align:middle;
+		margin-left:3%;
+	}
+	#logo272
+	{
+	max-height: 120px;
+	}
+
+	
+	/*  Mise en forme de la partie centrée de la bannière = Logos Dauphine | 272 */
+	#banniere_centre
+	{
+		display: inline-block;
+		vertical-align:middle;
+		text-align:middle;
+		margin-left:40%;
+	}
+	#logodauphine
+	{
+	max-height: 80px;
+	}
+
+	
+	/*  Mise en forme de la partie droite de la bannière = Logos PSL EQUIS */
+	#logo_PSL_EQUIS
+	{
+	max-height: 50px;
+	}
+
+	/*  Mise en forme de la partie droite ++ de la bannière = Logos Langues */
+	#banniere_langues
+	{
+		display: inline-block;
+		text-align:right;
+		vertical-align:middle;
+		margin-left:18%;
+	}
+	#banniere_langues_FR
+	{
+		display: inline-block;
+		vertical-align:bottom;
+	}
+	#banniere_langues_ENG
+	{
+		clear:both;
+	}
+	#logo_FR
+	{
+		max-width: 30px;
+	}
+	#logo_ENG
+	{
+		max-width: 30px;
+	}
+	
+	
+	
+	
+
+/**************************** MENU ***********************************/
+
+/* Mise en forme des textes */
+	.car_petit
+	{
+		font-size:0.8em;
+	}
+	.car_normale
+	{
+		font-size:1.2m;
+	}
+
+
+	/* Mise en page de la barre de menu */
+	#cssmenu ul,
+	#cssmenu li,
+	#cssmenu span,
+	#cssmenu a {
+	  margin: 0;
+	  padding: 0;
+	  position: relative;
+	}
+	#cssmenu {
+	  line-height: 1;
+	  /*border-radius: 5px 5px 0 0;
+	  -moz-border-radius: 5px 5px 0 0;
+	  -webkit-border-radius: 5px 5px 0 0; */
+	  background: #141414;
+	  background: -moz-linear-gradient(top, #333333 0%, #141414 100%);
+	  background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #333333), color-stop(100%, #141414));
+	  background: -webkit-linear-gradient(top, #333333 0%, #141414 100%);
+	  background: -o-linear-gradient(top, #333333 0%, #141414 100%);
+	  background: -ms-linear-gradient(top, #333333 0%, #141414 100%);
+	  background: linear-gradient(to bottom, #333333 0%, #141414 100%);
+	  /*border-bottom: 2px solid #0fa1e0;*/
+	  width: auto;
+	}
+	
+	
+	/* Ajout de la bande noire quand il n'y a plus d'autres catégories de menu */
+	#cssmenu:after,
+	#cssmenu ul:after {
+	  content: '';
+	  display: block;
+	  clear: both;
+	}
+	
+	/* Mise en forme "anchors" = permet de gérer la hauteur du menu*/
+	
+	#cssmenu a {
+	  background: #141414;
+	  background: -moz-linear-gradient(top, #333333 0%, #141414 100%);
+	  background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #333333), color-stop(100%, #141414));
+	  background: -webkit-linear-gradient(top, #333333 0%, #141414 100%);
+	  background: -o-linear-gradient(top, #333333 0%, #141414 100%);
+	  background: -ms-linear-gradient(top, #333333 0%, #141414 100%);
+	  background: linear-gradient(to bottom, #333333 0%, #141414 100%);
+	  color: #ffffff;
+	  display: block;
+	  font-family: 'PT Sans','Raleway', Helvetica, Arial, Verdana, sans-serif;
+	  padding: 18px 19px;
+	  text-decoration: none;
+	}
+	
+	/* Taille de l'écriture du menu */
+	#cssmenu > ul > li > a {
+	  color: #ffffff;
+	  font-size: 13px;
+	}
+	
+	/* Sous menu */
+	
+	#cssmenu ul {
+		list-style: none;
+	}
+	#cssmenu > ul > li {
+	  display: inline-block;
+	  float: left;
+	  margin: 0;
+	}
+	
+	/* Alignement */
+	
+	#cssmenu.align-center {
+	  text-align: center;
+	}
+	#cssmenu.align-center > ul > li {
+	  float: none;
+	}
+	#cssmenu.align-center ul ul {
+	  text-align: left;
+	}
+	#cssmenu.align-right > ul {
+	  float: right;
+	}
+	#cssmenu.align-right ul ul {
+	  text-align: right;
+	}
+	
+
+	/* Survol du menu */
+
+	#cssmenu > ul > li:hover:after {
+	  content: '';
+	  display: block;
+	  width: 0;
+	  height: 0;
+	  position: absolute;
+	  left: 50%;
+	  bottom: 0;
+	  border-left: 10px solid transparent;
+	  border-right: 10px solid transparent;
+	  border-bottom: 10px solid rgb(107,107,107); /*#0fa1e0;*/
+	  margin-left: -10px;
+	}
+	
+	/* Sous menu */
+	#cssmenu > ul > li:first-child > a {
+	  border-radius: 5px 0 0 0;
+	  -moz-border-radius: 5px 0 0 0;
+	  -webkit-border-radius: 5px 0 0 0;
+	}
+	#cssmenu.align-right > ul > li:first-child > a,
+	#cssmenu.align-center > ul > li:first-child > a {
+	  border-radius: 0;
+	  -moz-border-radius: 0;
+	  -webkit-border-radius: 0;
+	}
+	#cssmenu.align-right > ul > li:last-child > a {
+	  border-radius: 0 5px 0 0;
+	  -moz-border-radius: 0 5px 0 0;
+	  -webkit-border-radius: 0 5px 0 0;
+	}
+	
+	#cssmenu > ul > li.active > a,
+	#cssmenu > ul > li:hover > a {
+	  color: #ffffff;
+	  box-shadow: inset 0 0 3px #000000;
+	  -moz-box-shadow: inset 0 0 3px #000000;
+	  -webkit-box-shadow: inset 0 0 3px #000000;
+	  background: rgb(107,107,107); /* #070707;*/
+	  background: -moz-linear-gradient(top, #262626 0%, #070707 100%);
+	  background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #262626), color-stop(100%, #070707));
+	  background: -webkit-linear-gradient(top, #262626 0%, #070707 100%);
+	  background: -o-linear-gradient(top, #262626 0%, #070707 100%);
+	  background: -ms-linear-gradient(top, #262626 0%, #070707 100%);
+	  background: linear-gradient(to bottom, #262626 0%, #070707 100%);
+	}
+	
+	
+	
+	#cssmenu .has-sub {
+	  z-index: 1;
+	}
+	#cssmenu .has-sub:hover > ul {
+	  display: block;
+	}
+	#cssmenu .has-sub ul {
+	  display: none;
+	  position: absolute;
+	  width: 200px;
+	  top: 100%;
+	  left: 0;
+	}
+	#cssmenu.align-right .has-sub ul {
+	  left: auto;
+	  right: 0;
+	}
+	#cssmenu .has-sub ul li {
+	  *margin-bottom: -1px;
+	}
+	
+	/* Mise en forme sous menu */
+	
+	#cssmenu .has-sub ul li a {
+	  background: rgb(107,107,107);/*#0fa1e0;*/
+	  
+	  border-bottom: 1px dotted rgb(150,150,150);/*#31b7f1;*/
+	  font-size: 11px;
+	  filter: none;
+	  display: block;
+	  line-height: 120%;
+	  padding: 10px;
+	  color: #ffffff; 
+	}
+	
+	/* Mise en forme sous menu */
+	
+	#cssmenu .has-sub ul li:hover a {
+	  background: rgb(150,150,150); /*#0c7fb0;*/
+	}
+	
+	#cssmenu ul ul li:hover > a {
+	  color: #ffffff;
+	}
+	#cssmenu .has-sub .has-sub:hover > ul {
+	  display: block;
+	}
+	#cssmenu .has-sub .has-sub ul {
+	  display: none;
+	  position: absolute;
+	  left: 100%;
+	  top: 0;
+	}
+	#cssmenu.align-right .has-sub .has-sub ul,
+	#cssmenu.align-right ul ul ul {
+	  left: auto;
+	  right: 100%;
+	}
+	
+	/* Mise en forme du sous-sous-menu */
+	
+	#cssmenu .has-sub .has-sub ul li a {
+	  background: rgb(150,150,150); /*#0c7fb0;*/
+	  border-bottom: 1px dotted #31b7f1;
+	}
+	#cssmenu .has-sub .has-sub ul li a:hover {
+	  background: rgb(170,170,170); /*#0a6d98;*/
+	}
+	#cssmenu ul ul li.last > a,
+	#cssmenu ul ul li:last-child > a,
+	#cssmenu ul ul ul li.last > a,
+	#cssmenu ul ul ul li:last-child > a,
+	#cssmenu .has-sub ul li:last-child > a,
+	#cssmenu .has-sub ul li.last > a {
+	  border-bottom: 0;
+	}
+
+/**************************** Image de bienvenue ***********************************/
+	
+
+
+	/*  Zone de l'image  */
+	#cadre
+	{
+		display: inline-block;
+		vertical-align: middle;
+		text-align: justify;
+		width: 70%;
+		margin-right: 15px;	
+			
+	}
+	
+	#image_cadre
+	{
+		margin-top:0%;
+		z-index:1;
+	}
+	
+	#bandeau
+	{
+		background:linear-gradient(to right, rgb(255,255,255) 66.405%, rgb(70,120,255) 9%, rgb(135,190,254)); 
+		margin-top: 25px;
+		margin-bottom: 25px;
+		/* border-radius: 0px 5px 5px 0px;	*/
+	}
+	
+	
+/*  ************   SLIDESHOW   ***********   */
+
+#slideshow {  
+    position: relative; 
+    width: 600px;  
+    height: 100%;  
+    background: #FFF;  
+    /* CSS3 effects */  
+    /*border-radius: 2px 2px 2px 2px;  */
+	box-shadow: 2px 4.5px 3px #1c1a19;
+	display:inline-block;
+	margin:0px;
+}  
+
+
+/* gestion des dimensions et débordement du conteneur */  
+#slideshow .container {  
+    position:relative;  
+	width: 100%;
+	height: 235px; 
+	padding-top: 15px;
+    overflow: hidden;
+}  
+
+
+/*  
+   le conteneur des slides 
+   en largeur il fait 100% x le nombre de slides 
+*/  
+#slideshow .slider {  
+    position: absolute;  
+    left:0; top:0;  
+    width: 403%;   /* 403% = 400% + ecart entre image => rajouter 3%/4 sur les keyframes  */
+    height: 100%;  
+}  
+
+  
+/* annulation des marges sur figure */  
+#slideshow figure {  
+    position:relative;  
+    display:inline-block;  
+    padding:0px; margin:0px; 
+	z-index:0;
+	/* background-color : #1c1a19;	
+	color:white; */
+}  
+
+/* petit effet de vignette sur les images */  
+#slideshow figure:after {  
+    position: absolute;  
+    display:inline-block;  
+    content: " ";  
+    top:0; left:0;  
+    width: 100%; height: 100%;  
+    box-shadow: 0 0 75px rgb(0,0,0); 
+} 
+
+/* styles des légendes */  
+#slideshow figcaption {  
+    position:absolute; 
+    left:0; right:0; bottom: 3px;  
+    padding: 7px;  
+    margin:0;  
+    /* border-top: 2px solid rgb(225,225,225);  */
+	z-index:2;
+    background: #fff;  
+	background:linear-gradient(to right, rgba(255,255,255,0.7), rgba(255,255,255,0.1));   
+	/* background: rgba(255,255,255,0.7); 	*/
+	background: rgb(233,233,233);
+	background:linear-gradient(to right, rgba(255,255,255,0.7) 50%, rgba(255,255,255,0.01));   
+	max-width:500px;
+}  
+
+.slideshow_police
+{
+	z-index:3;
+	text-decoration:none;
+    text-align:center;  
+    letter-spacing: 0.05em;  
+    word-spacing: 0.05em;  
+    font-family: Georgia, Times, serif;
+    color: #555;  
+    text-shadow: -1px -1px 0 rgba(255,255,255,0.3); 
+}
+
+/* ***  "Petits points" du slideshow  *** */
+	
+/* stopper les animation */
+.sl_command:target ~ #slideshow .slider,
+.sl_command:target ~ #slideshow figcaption,
+.sl_command:target ~ #slideshow .dots_commands li:first-child a:after {
+	-webkit-animation-play-state: paused;
+	-moz-animation-play-state: paused;
+	animation-play-state: paused;
+}
+
+/* redémarrer les animations */
+#sl_play:target ~ #slideshow .slider,
+#sl_play:target ~ #slideshow figcaption,
+#sl_play:target ~ #slideshow .dots_commands li:first-child a:after {
+	-webkit-animation-play-state: running;
+	-moz-animation-play-state: running;
+	animation-play-state: running;
+}
+ 
+
+
+	#slideshow .commands { display:none; }  
+	#slideshow .commands1 { display: block; }  
+
+	
+	#slideshow .c_slider
+	{  
+    position: absolute;  
+    left:0; top:0;  
+    width: 403%;  
+    height: 235px;  
+	background:#ffffff;
+	background-size:contain;
+	background-size: 600px 235px;
+	box-shadow: 0 0 75px rgb(0,0,0); 
+	}  
+
+	
+	/* on cache le slider */
+	.sl_i:target ~ #slideshow .slider								{ visibility: hidden }
+	/* on planque la 1ère pastille (cf. bonux suivant) */
+	.sl_i:target ~ #slideshow .dots_commands li:first-child a:after		{ display:none; }
+	/* pour afficher la 2ème pastille (cf. bonux suivant) */
+	.sl_i:target ~ #slideshow .dots_commands li:first-child a:before	{ display:block; }
+	
+	
+	/* lorsque on cible le premier slider */
+	/* on cache tous les "précédent" et "suivant" */
+	#sl_i1:target ~ #slideshow .commands								{ display: none; }
+	/* correspond au décalage des images */
+	#sl_i1:target ~ #slideshow .c_slider								{ left:0;}
+	/* on place la pastille tout à gauche */
+	#sl_i1:target ~ #slideshow .dots_commands li:first-child a:before	{ left:0; } 
+	/* On positionne la balise en haut de la page (qd on clique dessus, on ne se retrouve plus au dessus du cadre mais en haut de la page)*/
+	#sl_i1  
+	{
+		position:absolute;
+		top:0px;
+	}
+	 
+	/* même procédé lorsqu'on cible le second slide */
+	#sl_i2:target ~ #slideshow .commands								{ display: none; }
+	#sl_i2:target ~ #slideshow .c_slider								{ left:-100.7%; }
+	#sl_i2:target ~ #slideshow .dots_commands li:first-child a:before	{ left:22px; }
+	#sl_i2
+	{
+		position:absolute;
+		top:0px;
+	}
+	
+	/* puis le 3ème */
+	#sl_i3:target ~ #slideshow .commands								{ display: none; }
+	#sl_i3:target ~ #slideshow .c_slider								{ left:-201.4%; }
+	#sl_i3:target ~ #slideshow .dots_commands li:first-child a:before	{ left:45px; }
+	#sl_i3
+	{
+		position:absolute;
+		top:0px;
+	}
+	
+	/* et enfin le 4ème */
+	#sl_i4:target ~ #slideshow .commands								{ display: none; }
+	#sl_i4:target ~ #slideshow .c_slider								{  left:-302.1%; }
+	#sl_i4:target ~ #slideshow .dots_commands li:first-child a:before	{ left:67px; }
+	#sl_i4
+	{
+		position:absolute;
+		top:0px;
+	}
+	
+	.dots_commands  {
+		padding:0;
+		margin-top:215px;
+		margin-left:500px;
+		text-align: center;
+		z-index:10;
+	}
+	.dots_commands li {
+		display: inline;
+		padding:0; margin:0;
+		z-index:10;
+	}
+	.dots_commands a {
+		position: relative;
+		display: inline-block;
+		height:8px; width: 8px;
+		margin: 0 5px;
+		text-indent: -9999px;
+		background: #fff;
+		border-radius: 50%;
+		box-shadow: 0 1px 2px rgba(0,0,0,0.55) inset;
+	}
+	
+	/* quelques styles au focus */
+	.dots_commands a:focus { 
+		outline: none;
+		background: orange;
+	}
+	
+	.dots_commands li:first-child a { z-index: 25; }
+	
+	/* on style after et before, on utilisera les deux */
+	.dots_commands li:first-child a:after,
+	.dots_commands li:first-child a:before {
+		position: absolute;
+		top: 0; left: 0;
+		content: " ";
+		width: 8px; height: 8px;
+		background: #bd9b83;
+		z-index:10;
+
+		border-radius: 50%;
+		box-shadow: 0 1px 2px rgba(0,0,0,0.55) inset;
+	}
+
+	/* on anime "after" */
+	.dots_commands li:first-child a:after {
+		-webkit-animation: dotser 32s infinite;
+		-moz-animation: dotser 32s infinite;
+		animation: dotser 32s infinite;
+	}
+	/* on cache "before", on l'utilise uniquement au clic (cf. bonux précédent) */
+	.dots_commands li:first-child a:before { display:none; };
+	 
+	/* c'est parti pour l'animation ! */
+	@-webkit-keyframes dotser
+	{	
+		0%, 100% 	{ opacity: 1; left: 0; 		}
+	 		
+		20%			{ opacity: 1; left: 0;		}
+		22%			{ opacity: 0; left: 0;		}
+		23%			{ opacity: 0; left: 22px;	}
+		25%			{ opacity: 1; left: 22px;	}
+	 		
+		45%			{ opacity: 1; left: 22px;	}
+		47%			{ opacity: 0; left: 22px;	}
+		48%			{ opacity: 0; left: 45px;	}
+		50%			{ opacity: 1; left: 45px;	}
+	 		
+		70%			{ opacity: 1; left: 45px;	}
+		72%			{ opacity: 0; left: 45px;	}
+		73%			{ opacity: 0; left: 67px;	}
+		75%			{ opacity: 1; left: 67px;	}
+	 		
+		95%			{ opacity: 1; left: 67px;	}
+		97%			{ opacity: 0; left: 67px;	}
+		98%			{ opacity: 0; left: 0;		}
+	}
+	@-moz-keyframes dotser 
+	{	
+		0%, 100% 	{ opacity: 1; left: 0; 		}
+	 		
+		20%			{ opacity: 1; left: 0;		}
+		22%			{ opacity: 0; left: 0;		}
+		23%			{ opacity: 0; left: 22px;	}
+		25%			{ opacity: 1; left: 22px;	}
+	 		
+		45%			{ opacity: 1; left: 22px;	}
+		47%			{ opacity: 0; left: 22px;	}
+		48%			{ opacity: 0; left: 45px;	}
+		50%			{ opacity: 1; left: 45px;	}
+	 		
+		70%			{ opacity: 1; left: 45px;	}
+		72%			{ opacity: 0; left: 45px;	}
+		73%			{ opacity: 0; left: 67px;	}
+		75%			{ opacity: 1; left: 67px;	}
+	 		
+		95%			{ opacity: 1; left: 67px;	}
+		97%			{ opacity: 0; left: 67px;	}
+		98%			{ opacity: 0; left: 0;	}
+	}
+	@keyframes dotser 
+	{	
+		0%, 100% 	{ opacity: 1; left: 0; 		}
+	 		
+		20%			{ opacity: 1; left: 0;		}
+		22%			{ opacity: 0; left: 0;		}
+		23%			{ opacity: 0; left: 22px;	}
+		25%			{ opacity: 1; left: 22px;	}
+	 		
+		45%			{ opacity: 1; left: 22px;	}
+		47%			{ opacity: 0; left: 22px;	}
+		48%			{ opacity: 0; left: 45px;	}
+		50%			{ opacity: 1; left: 45px;	}
+	 		
+		70%			{ opacity: 1; left: 45px;	}
+		72%			{ opacity: 0; left: 45px;	}
+		73%			{ opacity: 0; left: 67px;	}
+		75%			{ opacity: 1; left: 67px;	}
+	 		
+		95%			{ opacity: 1; left: 67px;	}
+		97%			{ opacity: 0; left: 67px;	}
+		98%			{ opacity: 0; left: 0;	}
+	}
+
+
+
+/*  *** Animation slideshow ***  */
+
+/* fonction d'animation -->  % à ajouter légèrement, "ecart entre 2 images" */  
+@-webkit-keyframes slider
+{  
+    0%, 20%, 100%   { left: 0 }  
+    25%, 45%        { left: -100.7% }  
+    50%, 70%        { left: -201.4% }  
+    75%, 95%        { left: -302.1% }  
+}  
+@-moz-keyframes slider 
+{  
+    0%, 20%, 100%   { left: 0 }  
+	25%, 45%        { left: -100.7% }  
+    50%, 70%        { left: -201.4% }  
+    75%, 95%        { left: -302.1% }  
+}  
+@keyframes slider
+{  
+    0%, 20%, 100%   { left: 0 }  
+	25%, 45%        { left: -100.7% }  
+    50%, 70%        { left: -201.4% }  
+    75%, 95%        { left: -302.1% }   
+}  
+
+/* complétez le sélecteur : */  
+#slideshow .slider {  
+    /* ... avec la propriété animation */  
+    -webkit-animation: slider 32s infinite;  
+	-moz-animation: slider 32s infinite;
+	animation: slider 32s infinite;
+}  
+
+
+/* Animation légende */ 
+@-webkit-keyframes figcaptionner {  
+    0%, 25%, 50%, 75%, 100%                     { bottom: -55px;    }  
+    5%, 20%, 30%, 45%, 55%, 70%, 80%, 95%       { bottom: 5px;      }  
+} 
+@-moz-keyframes figcaptionner {  
+    0%, 25%, 50%, 75%, 100%                     { bottom: -55px;    }  
+    5%, 20%, 30%, 45%, 55%, 70%, 80%, 95%       { bottom: 5px;      }  
+} 
+@keyframes figcaptionner {  
+    0%, 25%, 50%, 75%, 100%                     { bottom: -55px;    }  
+    5%, 20%, 30%, 45%, 55%, 70%, 80%, 95%       { bottom: 5px;      }  
+}  
+/* ajouter à l'élément : */  
+#slideshow figcaption {  
+    /* ... la propriété animation */  
+	-webkit-animation: figcaptionner 32s infinite; 
+	-moz-animation: figcaptionner 32s infinite; 
+    animation: figcaptionner 32s infinite;  
+} 
+
+
+
+
+
+	.bouton_rouge
+	{
+		display: inline-block;
+		height: 25px;
+		position: absolute;
+		right: 5px;
+		bottom: 5px;
+		/* background: url('../Images/fond_bouton.png') repeat-x; */
+		/* background:rgb(50,255,50); */
+		background:#141414;
+		/* border: 1px solid #760001; */
+		border-radius: 5px;
+		font-size: 1em;
+		text-align: center;
+		padding: 3px 8px 0px 8px;
+		color: white;
+		text-decoration: none;
+	}
+
+	.bouton_rouge img
+	{
+		border: 0;
+	}
+
+	
+	#cadre_news
+	{
+		display: inline-block;
+		vertical-align: middle;
+		text-align: justify;
+		position: relative;
+		width: 27%;
+		font-size: 0.9em;
+		right:2%;
+		color:black;
+		max-height:130em;
+	}
+
+	#Article_intro_Titre
+	{
+		font-size:1.2em;
+		text-align:center;
+		font-family: 'PT Sans','Raleway', sans-serif;
+	}
+
+	.Article_intro
+	{
+		font-size:0.9em;
+		color:white;
+		background-color:rgba(0,0,0,0);
+		font-family: 'PT Sans','Raleway', sans-serif;
+		min-height: 100px;
+		max-height: 120px;
+		color:rgb(230,255,254);
+	}
+	
+	
+/**************************** Texte de l'article ***********************************/
+
+#bloc_page2
+{
+    width: 900px;
+    margin: auto;
+	/*padding-top:30px;*/
+	padding-bottom: 0px;
+	background-color:RGB(255,255,255);
+	/* box-shadow: 0px 4px 4px #1c1a19;	 */
+}
+
+
+
+
+/* Article principal (si texte sur le coté) */
+
+#art
+{
+	display: inline-block;
+	color:black;
+	vertical-align: top;
+	width:65%;
+	height:100%;
+	/*padding:30px;*/
+	padding-top:30px;
+	padding-left:60px;
+	padding-bottom:15px;
+	text-align:justify;
+	/*right:-30px;*/
+	
+}
+
+#art li
+{
+	margin-bottom:0.3em;
+}
+
+#art_accueil
+{
+	display: inline-block;
+	color:black;
+	vertical-align: top;
+	width:65%;
+	height:100%;
+	padding-left:0px;
+	/*padding-right:30px;*/
+	text-align:justify;
+}
+
+/* Article principal seul */
+
+#art_seul
+{
+	display: inline-block;
+	color:black;
+	vertical-align: top;
+	width:90%;
+	height:100%;
+	padding:30px;
+	text-align:justify;
+}
+
+
+/* Texte sur le côté droit */
+
+#asid
+{
+	display: inline-block;
+	text-align:center;
+	vertical-align: top;
+	position: relative;
+	width:31%;
+	height:100%;
+	box-shadow:none;
+	border-radius: 0px;
+	padding-top:30px;
+	font-family: 'PT Sans','Raleway', sans-serif;
+	color:black;
+	padding-bottom:30px;
+	/*background:linear-gradient(to bottom, rgb(233,233,233), rgb(255,255,255));*/
+	/*background:linear-gradient(to bottom, rgba(233,233,233,0.3), rgba(233,233,233,0.1)); */
+	background: -webkit-radial-gradient(circle, rgb(233,233,233), rgb(253,253,253)); /* Safari */
+	background: -moz-radial-gradient(circle, rgb(233,233,233), rgb(253,253,253)); /* Firefox 3.6 to 15 */
+	background: radial-gradient(circle, rgb(233,233,233), rgb(253,253,253)); /* Standard syntax */
+	left:35px;
+}
+
+#asid_nav
+{
+	display: inline-block;
+	text-align:left;
+	vertical-align: top;
+	position: relative;
+	width:26%;
+	height:100%;
+	box-shadow:none;
+	padding-top:30px;
+	padding-left: 10px;
+	font-family: 'PT Sans','Raleway', sans-serif;
+	padding-bottom:30px;
+	/* background-color:RGB(233,233,233); */
+	background: -webkit-radial-gradient(circle, rgb(233,233,233), rgb(253,253,253)); /* Safari */
+	background: -moz-radial-gradient(circle, rgb(233,233,233), rgb(253,253,253)); /* Firefox 3.6 to 15 */
+	background: radial-gradient(circle, rgb(233,233,233), rgb(253,253,253)); /* Standard syntax */
+	border-radius: 18px;
+}
+
+#asid_nav li 
+{
+	margin-bottom:0.3em;
+}
+
+#plaquette272
+	{
+	max-width: 150px;
+	}
+	
+.liens
+{
+	color:black;
+	font-style:normal;
+	text-decoration:none;
+	text-align:center;
+	font-family: 'PT Sans','Raleway', sans-serif;
+}
+
+.liens_news
+{
+	/* color:rgb(255,150,21); */
+	color:rgb(50,205,50);
+	font-family: 'PT Sans','Raleway', sans-serif;
+	text-decoration:none;
+	text-align:left;
+	font-size:1.1em;
+}
+
+.liens_news_titre
+{
+	/* color:rgb(255,150,21);
+	color: rgb(10,10,211);  */
+	color:white;
+	font-family: 'PT Sans','Raleway', sans-serif;
+	text-decoration:none;
+	text-align:left;
+	font-size:1.25em;
+	font-weight: 590;  /* Gras (mais plus faible que bold -> bold = 900) */
+}
+
+.liens_nav
+{
+	color:black;
+	font-style:normal;
+	text-decoration:none;
+	text-align:center;
+	color:rgb(20,20,20);
+	font-size:0.9em;
+}
+
+.titre_coté
+{
+	font-size:1.2em;
+	color:black;
+	font-weight:bold;
+	text-decoration:none;
+}
+
+.titre_coté_contact
+{
+	font-size:1.2em;
+	color:black;
+	font-weight:bold;
+	text-decoration:none;
+	font-weight:390;
+}
+
+h1
+{
+	font-family: 'PT Sans','Raleway', sans-serif;
+	color: rgb(10,10,211);
+	line-height: 100%;
+	text-align:center;
+	margin: .3em 0 .5em 0;
+	font-size:125%;
+	font-weight:300;
+	/* letter-spacing: -2px;*/
+}
+
+.Dates
+{
+	text-align:justify;
+
+}
+
+#map_canvas {
+	width: 500px;
+	height: 400px;
+}
+
+
+
+/******************* MISE EN PAGE DU PIED DE PAGE ********************/
+
+footer
+{
+	width: 900px ;
+    /*margin: auto;*/
+	/* background-color:RGB(233,233,233); */
+	background:white;
+	font:0.01em;
+	border-radius: 10px;
+}
+
+#pied_page
+{
+	text-align:center;
+	padding-top:20px;
+	padding-bottom:1px;
+	font-size:0.9em;
+}
+
+/* ***** Mise en forme de l'organigramme de l'association */
+
+#organigramme
+{
+	width:600px;
+}
+
+#organigramme_div
+{
+	width:580px;
+	text-align:center;
+}
+
+/* ***** Mise en forme des logos sociaux en pied de page ****/
+
+.social_div
+{
+	margin-top:1em;
+	margin-bottom:-6em;
+	height:40px;
+	display: inline-block;
+	vertical-align: 20%;
+}
+
+.social
+{
+	height:40px;
+
+}
+
+.social_foot
+{
+	display:block;
+	height:1px;
+	width:900px;
+	margin-top:-2em;
+}
+
+
+/* **** Mise en forme des titres pour l'actualité ***/
+
+#DATE
+{
+      font-size: 85%;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #bbb;
+      font-size: 10px;
+      font-family: "Lucida Grande", Verdana, Helvetica, Arial, sans-serif;
+      font-weight: 100;	
+}
+
+#Titre_actu
+{	
+	font: bold 34px "Century Schoolbook", Georgia, Times, serif;
+	color: rgb(10,10,211);
+	line-height: 90%;
+	margin: .2em 0 .4em 0;
+	letter-spacing: -2px;
+}
+
+/* Page d'accueil -> 5 points du Master */
+#Master_points
+{
+	display: inline-block;
+	text-align:left;
+	vertical-align: top;
+	position: relative;
+	width:100%;
+	height:100%;
+	box-shadow:none;
+	border-radius: 30px;
+	font-family: 'PT Sans','Raleway', sans-serif;
+	color:black;	
+	background:rgb(233,233,233);
+	background:rgba(233,233,233,0.6);
+	border:1px solid black;
+}
+
+#Points_titre
+{
+	font-family: 'PT Sans','Raleway', sans-serif;
+	color: rgb(37,66,120);
+	line-height: 100%;
+	text-align:center;
+	margin: .3em 0 .5em 0;
+	font-size:160%;
+	font-weight:300;
+	/* letter-spacing: -2px;*/
+	border-top : 2px solid;
+	border-right : 2px solid;
+	border-left : 2px solid;
+	border-radius: 35px 35px 0px 0px;
+	border-color: rgb(37,66,120);
+}
+
+#logo_master
+{
+	width:150px;
+	position:relative;
+	top:15px;
+	margin-left:5px;
+	margin-right:5px;
+}
+
+#art_accueil ul li
+{
+	padding:3px;
+	font-family: 'PT Sans','Raleway', sans-serif;
+	font-size: 95%;
+	margin-bottom:0.3em;
+	color: black;
+	display : list-item;
+	/* list-style-image : url(puce.gif); */
+}
+
+/* ----------------------------------------------------- Mise en page des tableaux -----------------------------------*/
+
+table
+{
+    border-collapse: collapse;
+	text-align:center;
+	margin-left:auto;
+	margin-right:auto;
+}
+
+.td_special td
+{
+	border:none;
+	padding-bottom:0px;
+	padding-top:0px;
+}
+
+td/* Mettre une bordure sur les td ET les th */
+{
+    /*border: 1px solid black;*/
+	/*width: 150px;*/
+	padding-top:5px;
+	padding-bottom:5px;
+	padding-left:5px;
+	padding-right:5px;
+    border-bottom: 1px solid #fff;
+    color: #669;
+    border-top: 1px solid #fff;
+    background: #e8edff;
+	font-size:13px;
+}
+
+thead td{
+    /*background-color: green;*/
+	background: #b9c9fe;
+    /*color: white;*/
+	color: #039;
+	/*border: 1px solid black;*/
+	font-weight: bold;
+	border-top: 2px solid #d3ddff;
+    border-bottom: 1px solid #fff;
+}
+
+td.Cours
+{
+	width: 250px;
+	font-weight:bold;
+}
+
+td.Enseignant
+{
+	width: 200px;
+}
+
+td.ECTS
+{
+	width: 70px;
+}
+
+tbody tr:hover td 
+{
+    background: #d0dafd;
+    color: #339;
+}
+
+
+/*
+.Temoignage_gauche
+{
+	margin-left:-300px;
+	margin-right:150px;
+	color: rgb(150,150,150);
+	text-align:justify;
+}
+
+.Temoignage_gauche_nom
+{
+	margin-top:30px; 
+	margin-left:-300px;
+	margin-right:150;
+	color: rgb(0,81,159);
+}
+
+.Temoignage_droite
+{
+	text-align:right;
+	margin-left:-130px;
+	margin-right:20px;
+	color: rgb(150,150,150);
+	text-align:justify;
+}
+
+.Temoignage_droite_nom
+{
+	text-align:right;
+	margin-top:30px; 
+	margin-left: 150 px;
+	margin-right:20px;
+	color: rgb(0,81,159);
+}
+*/
+
+
+.Temoignage_nom
+{
+	margin-top:35px;
+	color: rgb(0,81,159);
+}
+
+.Temoignage
+{
+	color: rgb(140,140,140);
+	text-align:justify;
+}
+
+
